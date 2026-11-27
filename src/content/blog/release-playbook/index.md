@@ -4,6 +4,7 @@ description: Step by step instructions on how to release a Flutter app
 date: 2024-10-17
 tags:
   - flutter
+draft: true
 ---
 
 Releasing a Flutter app isn't necessarily simple. There are a hundred and one things to remember related to signing your app, creating app store assets, distributing the app, and more.

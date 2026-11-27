@@ -4,6 +4,7 @@ description: "Crash course on using VS Code snippets to write code faster"
 date: 2025-07-15
 tags:
   - vs-code
+draft: true
 ---
 
 You should use VS Code snippets more than you do and that's not just an opinion.

@@ -1,7 +1,7 @@
 ---
 title: "SpanOS Dev Log 1"
 date: 2026-02-18
-draft: false
+draft: true
 ---
 
 The monotony of days shatters under the weight of AI. Every door, window, vent, and gate of opportunity is blown open by the intelligent token predictors we call LLMs. You can learn anything and become anyone just by chatting with your agent of choice.

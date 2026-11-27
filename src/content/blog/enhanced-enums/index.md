@@ -4,6 +4,7 @@ description: "Use enhanced enums from Flutter 3 to simplify your code"
 date: 2024-10-15
 tags:
   - flutter
+draft: true
 ---
 
 > Enums were good. Now they’re great.

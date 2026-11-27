@@ -2,6 +2,7 @@
 title: "Create a Chrome Extension With React, Typescript, and Tailwindcss"
 description: "Just the steps to create a Chrome Extension"
 date: 2024-10-15
+draft: true
 ---
 
 > This article was inspired by [Creating a Chrome Extension with React a Step by Step Guide](https://medium.com/@tharshita13/creating-a-chrome-extension-with-react-a-step-by-step-guide-47fe9bab24a1).

@@ -4,6 +4,7 @@ description: "Start tracking your traffic with Amplitude"
 date: 2025-06-15
 tags:
   - astro
+draft: true
 ---
 
 There are a handful of blogs about adding Google Analytics to your Astro website and virtually none that do the same for Amplitude. In this post, I'll show you how to quickly set up Amplitude analytics on an Astro website so you can use all of the marvelous charting tools Amplitude has to offer.

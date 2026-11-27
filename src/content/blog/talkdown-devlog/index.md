@@ -2,6 +2,7 @@
 title: Talkdown Devlog
 description: Markdown based config for chat agents.
 date: 2025-10-15
+draft: true
 ---
 
 - Name: Talkdown

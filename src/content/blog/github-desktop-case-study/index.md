@@ -3,7 +3,7 @@ title: "Github Desktop Case Study"
 description: "Where is the PR button?"
 date: 2026-06-19
 tags: [github-desktop, efficiency, case-study]
-draft: false
+draft: true
 ---
 
 I never officially learned how to use `git` on the command line. When I first started programming, I was introduced to Github Desktop by an ad that I will forever be grateful for and since then I do everything git-related in the Github Desktop GUI. Almost everything I do on a daily button is one click away.

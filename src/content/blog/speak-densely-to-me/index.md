@@ -3,6 +3,7 @@ title: "Speak Densely To Me"
 description: ""
 date: 2026-06-12
 tags: ["apl"]
+draft: true
 ---
 
 I can't understand the output from Fable, let alone Opus. Not because I'm a dummy, but because once the model melds with my code base the density of it's explanations become unreasonably high. Anthropic has engineered token efficiency at the cost of fast human understanding. The outputs from Fable are especially context-heavy. Every word, every token, has earned it's place in the output and that output is not for me, the human. That output is the frosting on top of a convoluted, cross-file code update which I as the developer no longer need to grasp strongly. In fact, the more I try to read and understand the output from Claude, the more I realize that's not something I want to do. 

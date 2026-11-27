@@ -2,6 +2,7 @@
 title: "Setup Supabase Email Architecture"
 description: "Create a reset password flow for your Flutter app using Supabase"
 date: 2025-08-15
+draft: true
 ---
 
 To get started, choose a scheme and host name. You will use these to create the redirect URL for your app:

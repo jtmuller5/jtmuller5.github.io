@@ -3,6 +3,7 @@ title: "Removing Myself"
 description: "An accidental eureka moment"
 date: 2026-06-11
 tags: []
+draft: true
 ---
 I started building BrainFables today. It is a personal dashboard for visualizing features you build with AI. But it's not just for code. It can also be used to visualize physics phenomena, mathematical theorems, chemical reactions, and anything else you need to understand. A "Fable", playfully named after the model that made it, is an interactive file built on top of a simple markdown file. I was inspired by this interactive explanation of the Riehmann hypothesis and decided to productize it like any wannabe entrepreneur would.
 

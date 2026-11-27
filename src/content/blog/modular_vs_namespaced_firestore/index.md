@@ -2,6 +2,7 @@
 title: "Modular vs Namespaced Firestore"
 description: "Tips and tricks to wield Firestore like a pro on serverless cloud functions"
 date: 2025-10-20
+draft: true
 ---
 
 There are currently two versions of the Firebase APIs, one that is namespaced and one that is modular. For at least a year, I brushed off the notion that they were different and was repeatedly confused/frustrated when VS Code would lint the Firebase methods I've known and loved. Today, I finally decided to educate myself.
